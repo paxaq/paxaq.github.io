@@ -21,6 +21,7 @@
           <li><a href="https://www.linkedin.com/pulse/trillion-dollar-question-why-north-american-payments-zhiqiang-pan-kp9oe/">The Trillion-Dollar Question</a></li>
           <li><a href="https://tmenu.ai/2025/12/04/is-the-japanese-model-the-future-of-small-restaurants-in-north-america-2/?lang=en_US">Is the "Japanese Model" the Future of Small Restaurants in North America?</a></li>
         </ul>
+        <p>Toys: <a href="/typing-game/">Letter Party</a> — a typing game for little hands</p>
       </noscript>
     </div>
   </div>
@@ -119,6 +120,7 @@
           <ul class="page-list">
             <li>Retro gaming — Ultima Online, handheld emulation.</li>
             <li>Homelab tinkering — VPN topologies, dashboards no one reads but me.</li>
+            <li>Tiny toys — <a href="/typing-game/" target="_blank" rel="noopener">Letter Party</a>, a typing game for little hands.</li>
             <li>New models the day they drop — image, voice, multimodal.</li>
             <li>Food, both ends — restaurant software by day, recipe rabbit holes by night.</li>
             <li>Bilingual reading — English tech writing + Chinese indie-dev communities.</li>
@@ -346,6 +348,7 @@
     ['header', 'Off-hours'],
     ['out', '  <span class="amber">·</span> retro gaming — Ultima Online, handheld emulation'],
     ['out', '  <span class="amber">·</span> homelab tinkering — VPN topologies, dashboards no one reads but me'],
+    ['out', '  <span class="amber">·</span> tiny toys — <a class="link" href="/typing-game/" target="_blank" rel="noopener">Letter Party</a>, a typing game for little hands'],
     ['out', '  <span class="amber">·</span> new models the day they drop — image, voice, multimodal'],
     ['out', '  <span class="amber">·</span> food, both ends — restaurant software by day, recipe rabbit holes by night'],
     ['out', '  <span class="amber">·</span> bilingual reading — English tech writing + Chinese indie-dev communities'],
